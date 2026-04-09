@@ -1,0 +1,3 @@
+Tener Python 3.10.x instalado 
+py -3.10 -m venv venv
+venv\Scripts\activate

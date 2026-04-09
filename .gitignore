@@ -1,0 +1,82 @@
+# Entorno Virtual
+venv/
+env/
+ENV/
+.venv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# IPython
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Jupyter
+.jupyter/
+jupyter_notebook_config.json
+
+# PEP 582
+__pypackages__/
+
+# Mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre
+.pyre/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Archivos de audio
+*.wav
+*.mp3
+*.flac
+
+# Archivos de modelo descargados
+models/
+*.pt
+*.pth
+
+# Archivos temporales
+*.tmp
+*.temp
+.cache/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+.Thumbs.db
+
+# Archivos de desarrollo local
+.env
+.env.local
+*.log

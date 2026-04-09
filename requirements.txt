@@ -1,0 +1,5 @@
+TTS
+torch==2.1.2
+soundfile
+transformers==4.36.2
+torchaudio==2.1.2
