@@ -25,11 +25,13 @@ py -3.10 -m venv venv
 ### 3. Activar el entorno virtual
 
 **En Windows:**
+
 ```bash
 venv\Scripts\activate
 ```
 
 **En macOS/Linux:**
+
 ```bash
 source venv/bin/activate
 ```
@@ -44,13 +46,13 @@ pip install -r requirements.txt
 
 El proyecto utiliza las siguientes librerías:
 
-| Dependencia | Versión |
-|---|---|
-| TTS | (última) |
-| torch | 2.1.2 |
-| soundfile | (última) |
-| transformers | 4.36.2 |
-| torchaudio | 2.1.2 |
+| Dependencia  | Versión  |
+| ------------ | -------- |
+| TTS          | (última) |
+| torch        | 2.1.2    |
+| soundfile    | (última) |
+| transformers | 4.36.2   |
+| torchaudio   | 2.1.2    |
 
 > **Nota:** TTS, soundfile y algunas otras dependencias instalarán automáticamente sus versiones compatibles.
 
@@ -111,6 +113,7 @@ device = "cuda" if torch.cuda.is_available() else "cpu"
 ### El modelo no se descarga
 
 Asegúrate de tener:
+
 - Conexión a internet estable
 - ~2 GB de espacio en disco libre
 - Permisos de escritura en la carpeta del proyecto
